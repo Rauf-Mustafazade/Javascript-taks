@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.circle{
+ 
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    border: 3px solid rgb(38, 255, 0);
+    background-color: aqua;
+     display: flex;
+        justify-content: center;
+        align-items: center;
+        p{
+            display: none;
+        }
+}
+
+       
+   
